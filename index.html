@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LeerKompas Palliatieve Zorg | TPZ Midden-Nederland (versie 20-10-2026)</title>
+<title>LeerKompas Palliatieve Zorg | TPZ Midden-Nederland</title>
 <style>
 :root{
   --dk:#46571b; --dk2:#374515; --lk:#93ab67; --lk2:#b5cc8e;
@@ -954,7 +954,7 @@ a.cite:hover{background:var(--grijs2)}
       <a class="kad-rij" href="https://palliaweb.nl/opleidingen?searchText=&categoryids=436#submit-scroll-anchor" target="_blank" rel="noopener"><span class="kad-t">Palliaweb: opleidingscatalogus</span><span class="kad-d">Zoekpagina voor bijscholingen palliatieve zorg.</span></a>
       <a class="kad-rij" href="https://kinderpalliatief.nl/scholing/training" target="_blank" rel="noopener"><span class="kad-t">Kenniscentrum Kinderpalliatieve Zorg: scholingsaanbod</span><span class="kad-d">Actueel aanbod van trainingen en scholingen over kinderpalliatieve zorg.</span></a>
       <a class="kad-rij" href="https://www.vptz.nl/over-vptz/vptz-academie/" target="_blank" rel="noopener"><span class="kad-t">VPTZ Academie</span><span class="kad-d">Trainingen voor vrijwilligers en coördinatoren in de palliatieve terminale zorg.</span></a>
-      <a class="kad-rij" href="https://www.palliactief.nl/congressen-symposia" target="_blank" rel="noopener"><span class="kad-t">Palliactief</span><span class="kad-d">Congressen en symposia van de Nederlandse vereniging voor professionele palliatieve zorg.</span></a>
+      <a class="kad-rij" href="https://www.palliactief.nl/agenda" target="_blank" rel="noopener"><span class="kad-t">Palliactief</span><span class="kad-d">Congressen en symposia van de Nederlandse vereniging voor professionele palliatieve zorg.</span></a>
       <a class="kad-rij" href="https://carend.nl/overzichtspagina" target="_blank" rel="noopener"><span class="kad-t">Carend</span><span class="kad-d">Webinars, congressen en scholingen over palliatieve zorg.</span></a>
     </div>
   </div>
@@ -990,7 +990,7 @@ a.cite:hover{background:var(--grijs2)}
     <h3>Colofon</h3>
     <p><b>Samengesteld door</b> Lonneke van Leeuwen, projectleider deskundigheidsbevordering, actielijn Deskundigheidsbevordering van de Transformatie Palliatieve Zorg Midden-Nederland.</p>
     <p><b>Voor wie?</b> Interne trainers en deskundigheidsbevorderaars: iedereen die in de eigen organisatie werkt aan de deskundigheid van zorgprofessionals in palliatieve zorg.</p>
-    <p><b>Versie.</b> <span id="colofon-versie"></span>.</p>
+    <p><b>Laatst bijgewerkt.</b> <span id="colofon-versie"></span>.</p>
     <p><b>Bronnen.</b> Alle bronnen waarnaar in het LeerKompas wordt verwezen, staan in de <a href="#" onclick="goTo({tab:'bronnen'});return false" style="color:var(--dk);font-weight:700">Bronnenlijst</a>.</p>
     <p><b>Vragen, aanvullingen of correcties?</b> Neem contact op met Lonneke van Leeuwen.</p>
     <p><a class="btn" href="mailto:lonneke.van.leeuwen@tpz-midden.nl?subject=Suggestie%20LeerKompas%20Palliatieve%20Zorg" style="text-decoration:none">Vraag, aanvulling of correctie doorgeven</a></p>
@@ -1010,7 +1010,7 @@ a.cite:hover{background:var(--grijs2)}
 </div>
 
 <div class="ftr">
-  <span>TPZ Midden-Nederland · LeerKompas Palliatieve Zorg · versie 20-10-2026 · <a href="#" onclick="goTo({tab:'colofon'});return false">Colofon en disclaimer</a> · <a href="#" onclick="goTo({tab:'bronnen'});return false">Bronnenlijst</a></span>
+  <span>TPZ Midden-Nederland · LeerKompas Palliatieve Zorg · <span id="voet-bijgewerkt"></span> · <a href="#" onclick="goTo({tab:'colofon'});return false">Colofon en disclaimer</a> · <a href="#" onclick="goTo({tab:'bronnen'});return false">Bronnenlijst</a></span>
 </div>
 
 <script>
@@ -1159,8 +1159,8 @@ const WERKVORMEN_CONTENT = {
   },
   4: {
     items: [
-      /* Verborgen op 20-11-2026: Palliaweb-pagina bestaat niet meer (404), materiaal niet terug te vinden. Niet verwijderd. */
-      { verborgen:true, naam:'"Palliatieve casuïstiek"', desc:'Vijf uitgewerkte casusbeschrijvingen (cervixkanker, maagkanker, pancreaskanker, levercirrose, dementie/kwetsbaarheid) om klinisch redeneren, prognose-inschatting, multidimensionele probleemherkenning en proactieve zorgplanning bij complexe casuïstiek te oefenen.', meta:'Palliaweb onderwijsmaterialen', url:'https://palliaweb.nl/onderwijsmaterialen/palliatieve-casuistiek' }
+      /* 27-11-2026: weer getoond met nieuwe link (pdf Pasemeco 2025, dezelfde vijf casussen); de oude Palliaweb-pagina gaf 404. */
+      { naam:'"Palliatieve casuïstiek"', desc:'Vijf uitgewerkte casusbeschrijvingen (cervixkanker, maagkanker, pancreaskanker, levercirrose, dementie/kwetsbaarheid) om klinisch redeneren, prognose-inschatting, multidimensionele probleemherkenning en proactieve zorgplanning bij complexe casuïstiek te oefenen.', meta:'Pasemeco · Palliaweb (pdf, 2025)', url:'https://palliaweb.nl/getmedia/b171782d-b5ac-409e-aaa1-c60c18bf569e/Casuistiek-abdomen-Pasemeco-2025-MvdB.pdf' }
     ],
     toolboxExtra: true
   }
@@ -1231,6 +1231,9 @@ const PRAKTIJKTOOLS_CONTENT = {
 
 /* ===================== VERSIE & WIJZIGINGEN ===================== */
 const VERSIE = '2026-10-20';
+/* datum van de laatste inhoudelijke wijziging: bij elke publicatie bijwerken (tonen als "Laatst bijgewerkt: DD-MM-JJJJ") */
+const BIJGEWERKT = '2026-11-27';
+const fmtBijgewerkt = iso => iso.split('-').reverse().join('-');
 const V = '2026-10-05';
 // Inzendingen van materialen: vul hier het e-mailadres en/of een online formulier (bijv. Microsoft Forms) in.
 const INZEND = { email:'lonneke.van.leeuwen@tpz-midden.nl', formUrl:'' };
@@ -1378,7 +1381,7 @@ WERKVORMEN_CONTENT.com = { toolboxExtra:true, items:[
 
 WERKVORMEN_CONTENT.pn = { items:[
   { naam:'De reis van Esther', desc:'Negen korte filmpjes met handleiding en PowerPoint, gemaakt vanuit de ervaringen van Esther ten Brink als patiënt in de palliatieve fase, samen met haar naasten en zorgverleners. Thema\'s zijn onder meer vroegtijdige palliatieve zorg, gezien worden als mens, samen beslissen, continuïteit van zorg, aandacht voor naasten, zingeving en regie. Sterk materiaal om het perspectief van patiënt en naasten in te brengen; elk filmpje is los te gebruiken in een teamoverleg, klinische les of scholing.', meta:'Palliaweb onderwijsmaterialen · Propallia', url:'https://palliaweb.nl/onderwijsmaterialen/de-reis-van-esther' },
-  { verborgen:true, /* Verborgen op 20-11-2026: pdf op o2pz.nl geeft 404, ook de O2PZ-pagina Ervaringsleren is weg. Niet verwijderd. */ naam:'Tips voor ervaringsleren en patiëntenparticipatie', added:'2026-11-06', desc:'Checklist voor het inzetten van ervaringsdeskundigen bij scholing: welke afspraken je vooraf maakt (doel, rol, tijd, privacy, vergoeding), hoe je een veilige setting creëert en hoe je emoties opvangt en de sessie afrondt. Met aparte tips voor online ervaringsleren. Geschreven voor het zorgonderwijs, maar ook bruikbaar bij scholing in je eigen organisatie.', meta:'O²PZ (pdf, 2023)', url:'https://www.o2pz.nl/over+o2pz/ervaringsleren/2532920.aspx' }
+  { /* Verborgen op 20-11-2026 (o2pz.nl gaf 404), weer getoond op 27-11-2026: pagina en pdf werken weer. */ naam:'Tips voor ervaringsleren en patiëntenparticipatie', added:'2026-11-06', desc:'Checklist voor het inzetten van ervaringsdeskundigen bij scholing: welke afspraken je vooraf maakt (doel, rol, tijd, privacy, vergoeding), hoe je een veilige setting creëert en hoe je emoties opvangt en de sessie afrondt. Met aparte tips voor online ervaringsleren. Geschreven voor het zorgonderwijs, maar ook bruikbaar bij scholing in je eigen organisatie.', meta:'O²PZ (pdf, 2023)', url:'https://www.o2pz.nl/over+o2pz/ervaringsleren/2532920.aspx' }
 ] };
 WERKVORMEN_CONTENT.trans = { items:[
   { naam:'PaTz-werkvorm "Palliatieve zorg aan een kind of jongere: wie kan jou helpen?"', added:V, desc:'Werkvorm voor huisartsen en wijkverpleegkundigen om te verkennen wie zij kunnen betrekken bij de zorg voor een ernstig ziek kind of jongere.', meta:'Stichting PaTz · Peper voor de PaTz', url:PEPER+'/werkvormen/palliatieve-zorg-aan-een-kind-of-jongere-wie-kan-j' },
@@ -1404,6 +1407,7 @@ PRAKTIJKTOOLS_CONTENT[0].items.unshift(
 WERKVORMEN_CONTENT[2].items.push({ naam:'Animatie "Proactieve zorgplanning in de palliatieve fase"', added:'2026-10-30', linkLabel:'bekijk video', desc:'Korte animatie die uitlegt wat proactieve zorgplanning is en waarom het belangrijk is. Bruikbaar als opening van een scholing of teamoverleg over PZP.', meta:'Stichting PZNL · Toolbox Kwaliteitskader palliatieve zorg Nederland (video, YouTube)', url:'https://www.youtube.com/watch?v=2cKzez7XAdY' });
 WERKVORMEN_CONTENT[3].items.push({ naam:'Animatie "Coördinatie en continuïteit in de palliatieve zorg"', added:'2026-10-30', linkLabel:'bekijk video', desc:'Korte animatie over coördinatie en continuïteit van zorg in de palliatieve fase. Bruikbaar als opening van een scholing of teamoverleg over samenwerken en overdracht.', meta:'Stichting PZNL · Toolbox Kwaliteitskader palliatieve zorg Nederland (video, YouTube)', url:'https://www.youtube.com/watch?v=8HQR9zbgqf8' });
 WERKVORMEN_CONTENT[3].items.push({ naam:'Animatie "De kracht van samenwerking in de laatste levensfase"', added:'2026-11-06', linkLabel:'bekijk video', desc:'Korte animatie over de vragen en behoeften die in de laatste levensfase ontstaan, welke partijen uit zorg en sociaal domein daarbij een rol kunnen spelen en wat samenwerking oplevert. Bruikbaar om het gesprek te openen in een overleg of training. Er is ook een versie zonder ondertiteling.', meta:'Agora · PZNL · NPPZ II (video, YouTube)', url:'https://youtu.be/WWSWxtYc7dk', knoppen:[{label:'Bekijk video met ondertiteling', url:'https://youtu.be/WWSWxtYc7dk'},{label:'Bekijk video zonder ondertiteling', url:'https://youtu.be/FNpfvcbN-ls'}] });
+WERKVORMEN_CONTENT[3].items.push({ naam:'Animatie "Samenwerking zorg-sociaal domein in de laatste levensfase: welke rol pak jij?"', linkLabel:'bekijk video', desc:'Animatie die aan de hand van de fasen na een ongeneeslijke diagnose laat zien welke professionals en vrijwilligers, formeel en informeel, een rol kunnen spelen voor patiënt en naasten. In te zetten als gespreksopener.', meta:'Stichting PZNL · Agora · NPPZ II (video, YouTube)', url:'https://www.youtube.com/watch?v=sL6mLB1UF0Y', knoppen:[{label:'Bekijk video met ondertiteling', url:'https://www.youtube.com/watch?v=sL6mLB1UF0Y'},{label:'Bekijk video zonder ondertiteling', url:'https://youtu.be/CC5_38tqJRE'}] });
 
 /* uit de Toolkit en Trainingshandleiding Proactieve palliatieve zorg in de ggz (6-11-2026): alleen de onderdelen bij de kernelementen */
 const GGZ_TOOLKIT = 'https://surfsharekit.nl/objectstore/679360ba-2c16-4015-8dc6-9c2ccf039e1d';
@@ -1411,6 +1415,8 @@ const GGZ_TRAINING = 'https://surfsharekit.nl/objectstore/e7682f8b-0f30-4cda-842
 PRAKTIJKTOOLS_CONTENT[1].items.push({ naam:'Signaleren bij mensen met een ernstige psychiatrische aandoening (EPA)', added:'2026-11-06', desc:'Instructieblad voor het gebruik van de Surprise Question in de ggz, met vijf aanleidingen om de vraag te stellen en het advies om aanvullend somatisch te screenen, bijvoorbeeld met de VMSL-ggz, omdat lichamelijke klachten bij EPA vaak minder opvallen. In de toolkit Proactieve palliatieve zorg in de ggz, p. 8–10.', meta:'Amsterdam UMC · Hogeschool Inholland · Nivel · Toolkit Proactieve palliatieve zorg in de ggz, 2020 (pdf)', url:GGZ_TOOLKIT });
 WERKVORMEN_CONTENT[1].items.push({ naam:'Oefening Surprise Question', added:'2026-11-06', desc:'Oefening voor een groepsscholing: deelnemers bespreken in groepjes van 2 tot 4 bij welke cliënten ze de Surprise Question met "nee" zouden beantwoorden, en op basis van welke gegevens. Daarna bespreek je plenair hoe de vraag een vast onderdeel van het werk kan worden. Uit de trainingshandleiding bij de toolkit Proactieve palliatieve zorg in de ggz, p. 9.', meta:'Amsterdam UMC · Hogeschool Inholland · Nivel · Trainingshandleiding Proactieve palliatieve zorg in de ggz, 2020 (pdf)', url:GGZ_TRAINING });
 PRAKTIJKTOOLS_CONTENT[2].items.push({ naam:'Richtvragen voor het open gesprek met cliënt en naasten (ggz)', added:'2026-11-06', desc:'Lijst met richtvragen voor een gesprek over wensen en behoeften, apart voor de cliënt en voor naasten, bijvoorbeeld "Waar lig je \'s nachts wakker van?", "Wat wil je graag zelf blijven doen?" en "Wanneer wil je geïnformeerd worden?". Ontwikkeld voor de ggz, in de toolkit Proactieve palliatieve zorg in de ggz, p. 13.', meta:'Amsterdam UMC · Hogeschool Inholland · Nivel · Toolkit Proactieve palliatieve zorg in de ggz, 2020 (pdf)', url:GGZ_TOOLKIT });
+/* 27-11-2026: geen aparte knop naar de gesprekshandleiding, daarin staat dat die niet verder verspreid mag worden */
+PRAKTIJKTOOLS_CONTENT[2].items.push({ naam:'Poliklinische proactieve zorgplanningsgesprekken', desc:'Materiaal voor proactieve zorgplanningsgesprekken op de polikliniek van het ziekenhuis: een gesprekshandleiding en een zakkaartje met stappenplan voor de zorgverlener, een voorbereidende vragenlijst en een folder voor patiënten, en een implementatiehandreiking. Bedoeld voor artsen en verpleegkundigen op de poli.', meta:'Ziekenhuis Gelderse Vallei · NPPZ II · Palliaweb (pdf)', url:'https://palliaweb.nl/projecten-nationaal-programma-palliatieve-zorg-ii/poliklinische-proactieve-zorgplanning-gesprekken', knoppen:[{label:'Bekijk alle materialen', url:'https://palliaweb.nl/projecten-nationaal-programma-palliatieve-zorg-ii/poliklinische-proactieve-zorgplanning-gesprekken'},{label:'Zakkaartje stappenplan (pdf)', url:'https://palliaweb.nl/getmedia/131a6a5c-1ecc-4402-acf9-44b2640c0ebe/Zakkaartje-Stappenplan-Proactieve-zorgplanningsgesprek.pdf'}] });
 WERKVORMEN_CONTENT[2].items.push({ naam:'Oefeningen open gesprek en proactief zorgplan (ggz)', added:'2026-11-06', desc:'Twee oefeningen uit een training voor ggz-hulpverleners: in groepjes het open gesprek oefenen aan de hand van richtvragen, en samen een proactief zorgplan opstellen bij een eigen casus, met de Surprise Question, het Utrecht Symptoom Dagboek, een wensenboekje en palliatief redeneren.', meta:'Amsterdam UMC · Hogeschool Inholland · Nivel · Trainingshandleiding Proactieve palliatieve zorg in de ggz, 2020 (pdf)', url:GGZ_TRAINING });
 /* spellen: links aangevuld */
 (function(){
@@ -2492,8 +2498,9 @@ initInzendForm();
 try{ openRegio(sessionStorage.getItem('tpzdkb.regio'), true); }catch(e){}
 renderBorg();
 renderAll();
-document.getElementById('versie-lbl').textContent = 'Versie ' + fmtDatum(VERSIE);
-document.getElementById('colofon-versie').textContent = fmtDatum(VERSIE);
+document.getElementById('versie-lbl').textContent = 'Laatst bijgewerkt: ' + fmtBijgewerkt(BIJGEWERKT);
+document.getElementById('colofon-versie').textContent = fmtBijgewerkt(BIJGEWERKT);
+document.getElementById('voet-bijgewerkt').textContent = 'laatst bijgewerkt: ' + fmtBijgewerkt(BIJGEWERKT);
 document.addEventListener('keydown', (e)=>{ if(e.key==='Escape'){ document.getElementById('lightbox').classList.remove('vis'); sluitLeerModal(); sluitDisc(true); } });
 
 /* ===================== ZOEKEN IN HET HELE LEERKOMPAS ===================== */
