@@ -1172,7 +1172,7 @@ const PRAKTIJKTOOLS_CONTENT = {
     items: [
       { naam:'(KWF) Leerlijn PZ voor verzorgenden en verpleegkundigen', added:'2026-10-16', desc:'Leerlijn van vier dagdelen voor verzorgenden en verpleegkundigen in de VVT en ziekenhuizen in Midden-Nederland. Organisaties geven de scholing zelf, met eigen trainers en materialen met handleiding. Onderwerpen: basisprincipes van palliatieve zorg, signaleren en markeren, proactieve zorgplanning, symptoommanagement, communicatie, samenwerking en reflectie op de eigen rol.', meta:'Septet en Expertisecentrum Palliatieve Zorg UMC Utrecht, met PZNL · nieuws 29-9-2026', url:'https://palliaweb.nl/consortium-septet/Nieuws/Nieuwe-leerlijn-voor-goede-palliatieve-zorg', support:[{ titel:'Poster leerlijn', url:'https://palliaweb.nl/getmedia/b7d1e74d-2807-45b6-8bd7-b572cdee0d81/09-Poster-Leerlijn-palliatieve-zorg-V2.png' }] },
       { naam:'(KWF) Leerlijn PZ voor behandelaren (VS, PA en artsen)', geenOokLabel:true, added:'2026-10-16', desc:'Basisscholing voor verpleegkundig specialisten, physician assistants en artsen over palliatieve zorg aan patiënten met ongeneeslijke kanker: grotendeels e-learning plus één lesdag. Met het draaiboek kun je de scholing zelf geven in je eigen organisatie.', meta:'Scholing Palliatieve Zorg (voorheen KWF / Amsterdam UMC) · accreditatie VS 16p, PA 18p, artsen 8p', url:'https://scholingpalliatievezorg.nl/inschrijven-scholingen/basisscholing_palliatieve_zorg/vs-pa-en-artsen/', support:[{ titel:'Draaiboek voor deskundigheidsbevorderaars (pdf, 2023)', url:'materialen/draaiboek-docenten-basisscholing-vs-pa-artsen-2023.pdf' }] },
-      { naam:'Kennisquiz palliatieve zorg', desc:'Zelftoets waarmee zorgprofessionals hun kennis van palliatieve zorg breed testen — geschikt om de eigen deskundigheid te checken, los van een specifiek kernelement.', meta:'NPPZ', url:'https://nppz.org/kwaliteitskader-palliatieve-zorg/kennisquiz-palliatieve-zorg/' },
+      { naam:'Kennisquiz palliatieve zorg', desc:'Set quizvragen op basis van het Kwaliteitskader en de richtlijnen palliatieve zorg. Je stelt er zelf een quiz mee samen of vult er een bestaande quiz mee aan.', meta:'NPPZ II · PZNL (vragenset, pdf)', url:'https://nppz.org/kwaliteitskader-palliatieve-zorg/kennisquiz-palliatieve-zorg/', support:[{ titel:'Vragenset op Palliaweb', url:'https://palliaweb.nl/onderwijsmaterialen/vragenset-kennisquiz-palliatieve-zorg' }] },
       { naam:'Infographic "Palliatief, niet terminaal"', desc:'Beeldende uitleg van het verschil tussen de palliatieve fase (kan maanden tot jaren duren) en de stervensfase (de laatste dagen) — om het verschil uit te leggen aan collega\'s, patiënten en naasten.', meta:'Agora', url:'https://www.agora.nl/wp-content/uploads/2020/11/infographic-palliatief-niet-terminaal.pdf' },
       { naam:'Scholingsaanbod Netwerk PZ Utrecht stad en Zuidoost-Utrecht', desc:'Regionaal overzicht van het scholingsaanbod palliatieve zorg — niet kernelement-specifiek.', meta:'Netwerk Palliatieve Zorg Utrecht stad en Zuidoost-Utrecht', url:'https://palliaweb.nl/netwerk-utrechtstadenzuidoost/hulpverleners/scholing' },
       { naam:'Scholingsaanbod Netwerk PZ Noord West Utrecht en Utrecht Zuid', desc:'Regionaal overzicht van het scholingsaanbod palliatieve zorg — niet kernelement-specifiek.', meta:'Netwerk Palliatieve Zorg Noord West Utrecht en Utrecht Zuid', url:'https://palliaweb.nl/netwerk-noordwestutrechtenzuid/agenda' },
@@ -1232,7 +1232,7 @@ const PRAKTIJKTOOLS_CONTENT = {
 /* ===================== VERSIE & WIJZIGINGEN ===================== */
 const VERSIE = '2026-10-20';
 /* datum van de laatste inhoudelijke wijziging: bij elke publicatie bijwerken (tonen als "Laatst bijgewerkt: DD-MM-JJJJ") */
-const BIJGEWERKT = '2026-11-27';
+const BIJGEWERKT = '2026-12-04';
 const fmtBijgewerkt = iso => iso.split('-').reverse().join('-');
 const V = '2026-10-05';
 // Inzendingen van materialen: vul hier het e-mailadres en/of een online formulier (bijv. Microsoft Forms) in.
@@ -1389,6 +1389,33 @@ WERKVORMEN_CONTENT.trans = { items:[
   { naam:'Webinar "Ongeneeslijk ziek… en dan word je 18"', added:'2026-11-06', linkLabel:'bekijk webinar', desc:'Opgenomen webinar over de overgang naar volwassenenzorg voor jongeren die ongeneeslijk ziek zijn.', meta:'Consortium Ligare · Kenniscentrum Kinderpalliatieve Zorg (webinar, YouTube)', url:'https://www.youtube.com/watch?v=2VcuP0GgMs0' }
 ]};
 
+/* nieuw uit Palliaweb onderwijsmaterialen (4-12-2026) */
+const D_0412 = '2026-12-04';
+const KD_MBO = { desc:'Lesmodule met PowerPoint, casuïstiek, video en toetsvragen. Voor mbo-niveau.', meta:'Consortium Beroepsonderwijs · Palliaweb onderwijsmaterialen (2022)' };
+WERKVORMEN_CONTENT[2].items.push(
+  { naam:'Gereed: e-learning over proactieve zorgplanning bij dementie', added:D_0412, desc:'Gratis e-learning over het PZP-gesprek met mensen met dementie en hun naasten, met de nadruk op of zij klaar zijn voor het gesprek.', meta:'LUMC Expertisecentrum Palliatieve Zorg · Palliaweb onderwijsmaterialen (e-learning, 2026)', url:'https://palliaweb.nl/onderwijsmaterialen/e-learning-over-proactieve-zorgplanning-dementie' },
+  Object.assign({ naam:'"Proactieve zorgplanning en gezamenlijke besluitvorming" (Keuzedeel Palliatieve Zorg K1006, mbo)', added:D_0412, url:'https://palliaweb.nl/onderwijsmaterialen/proactieve-zorgplaning-en-gezamenlijke-besluitvorm' }, KD_MBO),
+  { naam:'"Het voeren van een ACP-gesprek" (leerlijn Advance Care Planning)', added:D_0412, desc:'Lesmodule met een casus en voorbeeldvideo\'s van een arts die een PZP-gesprek voert. Voor artsen, verpleegkundig specialisten en PA\'s.', meta:'Maastricht University · Pasemeco · Palliaweb onderwijsmaterialen (2021)', url:'https://palliaweb.nl/onderwijsmaterialen/het-voeren-van-een-acp-gesprek' }
+);
+WERKVORMEN_CONTENT[3].items.push(
+  { naam:'PaTz-simulatie', added:D_0412, desc:'Rollenspel waarin deelnemers als huisarts of (wijk)verpleegkundige een PaTz-bijeenkomst naspelen en fictieve patiënten bespreken.', meta:'Stichting PaTz · Palliaweb onderwijsmaterialen (2025)', url:'https://palliaweb.nl/onderwijsmaterialen/palliatieve-zorg-thuis-patz-simulatie' },
+  Object.assign({ naam:'"Coördinatie en continuïteit" (Keuzedeel Palliatieve Zorg K1006, mbo)', added:D_0412, url:'https://palliaweb.nl/onderwijsmaterialen/coordinatie-en-continuiteit-(keuzedeel-mbo)' }, KD_MBO)
+);
+WERKVORMEN_CONTENT[4].items.push(
+  { naam:'Palliatief klinisch redeneren: vier zelfstudie-opdrachten', added:D_0412, desc:'Zelfstudie-opdrachten met casuïstiek en antwoorden over angst en depressie, delier, misselijkheid en braken, en vermoeidheid in de palliatieve fase.', meta:'Radboudumc · Palliaweb onderwijsmaterialen (2024-2025)', url:'https://palliaweb.nl/onderwijsmaterialen/palliatief-klinisch-redeneren-angst-en-depressie', knoppen:[{label:'Angst en depressie', url:'https://palliaweb.nl/onderwijsmaterialen/palliatief-klinisch-redeneren-angst-en-depressie'},{label:'Delier', url:'https://palliaweb.nl/onderwijsmaterialen/palliatief-klinisch-redeneren-delier'},{label:'Misselijkheid en braken', url:'https://palliaweb.nl/onderwijsmaterialen/palliatief-klinisch-redeneren-misselijkheid'},{label:'Vermoeidheid', url:'https://palliaweb.nl/onderwijsmaterialen/palliatief-klinisch-redeneren-vermoeidheid'}] }
+);
+WERKVORMEN_CONTENT.com.items.push(
+  { naam:'Workshop "Gezamenlijke besluitvorming"', added:D_0412, desc:'Docentenhandreiking met PowerPoint-opzet voor een workshop over samen beslissen, gebaseerd op het boek "In gesprek over het leven en het einde" (2023).', meta:'PZNL · Palliaweb onderwijsmaterialen (uitgelicht)', url:'https://palliaweb.nl/onderwijsmaterialen/gezamenlijke-besluitvorming' },
+  { naam:'Zingeving in de palliatieve zorg (e-learning)', added:D_0412, desc:'Gratis e-learning om vragen rond zingeving en spiritualiteit te herkennen en te begeleiden, met opdrachten voor de praktijk.', meta:'Hogeschool Viaa · Palliaweb onderwijsmaterialen (e-learning, 2019)', url:'https://palliaweb.nl/onderwijsmaterialen/zingeving-in-de-palliatieve-fase-(leerwerkplaats)' },
+  { naam:'Educatiepakket Interculturele Zorg', added:D_0412, desc:'Film over een moslimpatiënt aan het eind van zijn leven, met vier deelfilms en educatiemateriaal, een richtlijn en een zakkaart. Door de maker bedoeld als achtergrondmateriaal; de films mag je alleen online tonen.', meta:'Elisabeth-TweeSteden Ziekenhuis · Palliaweb onderwijsmaterialen (2025)', url:'https://palliaweb.nl/onderwijsmaterialen/educatiepakket-interculturele-zorg' }
+);
+WERKVORMEN_CONTENT.pn.items.push(
+  { naam:'"Het verschil maken": lespakket over oog voor naasten en nabestaanden', added:D_0412, desc:'PowerPoint met handleiding voor een klinische les van ongeveer 30 minuten over aandacht voor naasten en nabestaanden, op mbo- en hbo-niveau. Hoort bij de gelijknamige film.', meta:'LUMC · Oog voor Naasten · Palliaweb onderwijsmaterialen (2026)', url:'https://palliaweb.nl/onderwijsmaterialen/klinische-les-oog-voor-naasten-en-nabestaanden', knoppen:[{label:'Lespakket', url:'https://palliaweb.nl/onderwijsmaterialen/klinische-les-oog-voor-naasten-en-nabestaanden'},{label:'Film', url:'https://www.youtube.com/watch?v=ZZu3JJZmNuU'},{label:'Basisles', url:'https://palliaweb.nl/onderwijsmaterialen/basisles-oog-voor-naasten-en-nabestaanden'}] }
+);
+PRAKTIJKTOOLS_CONTENT[0].items.push(
+  { naam:'Lessenserie palliatieve zorg mbo', added:D_0412, desc:'Zes PowerPoint-lessen met sprekersnotities en een bijsluiter voor docenten en trainers. Gemaakt voor het mbo, ook bruikbaar bij bij- en nascholing.', meta:'UNO Amsterdam · Amsterdam UMC (PowerPoint, 2026)', url:'https://unoamsterdam.nl/producten/lessenserie-palliatieve-zorg-mbo/' }
+);
+
 /* Werkvormen bij Vormen van leren staan sinds 8-10-2026 onder Overige praktijktools en werkvormen (bij elk kernelement).
    Community of Practice Palliatieve Zorg (MUMC+) is vervallen. */
 PRAKTIJKTOOLS_CONTENT[0].items.push(
@@ -1481,6 +1508,7 @@ PRAKTIJKTOOLS_CONTENT.com.items.push(
   { naam:'Taalwijzer Palliatieve Zorg', added:'2026-10-30', desc:'Handreiking over taalgebruik en framing: welke woorden en verhalen over palliatieve zorg werken positief of juist negatief. Bedoeld voor iedereen die in of met palliatieve zorg werkt, omdat zij mede bepalen hoe palliatieve zorg wordt gezien.', meta:'NPPZ II · Bureau Taalstrategie · Palliaweb (pdf)', url:'https://palliaweb.nl/publicaties/taalwijzer-palliatieve-zorg', support:[{titel:'Samenvatting (pdf)', url:'https://palliaweb.nl/getmedia/df77d86f-0250-40b9-a1f6-a5f455677160/NPPZII-samenvatting-Taalhandboek-(maart-2024).pdf'},{titel:'Volledige Taalwijzer (pdf)', url:'https://palliaweb.nl/getmedia/049c8374-794c-4611-b7ec-fef6a047cf65/NPPZII-Taalhandboek-(februari-2024).pdf'}] },
   GESPREKSWIJZER
 );
+PODCASTS.push({ naam:'Het Luisterend Oortje: Goede palliatieve zorg doe je samen', thema:[3], added:'2026-12-04', desc:'Aflevering over samenwerken in de palliatieve zorg en de pilot casemanager palliatieve zorg in Midden-Nederland: wanneer zet je een casemanager in, voor welke patiënten, en wat heb je er als huisarts of wijkverpleegkundige aan. Met een kaderarts palliatieve zorg, een huisarts en een casemanager.', meta:'RegiozorgNU · Het Luisterend Oortje, seizoen 3, aflevering 1 · 20 min', url:'https://app.springcast.fm/21398/goede-palliatieve-zorg-doe-je-samen' });
 PODCASTS.push({ naam:'Palliapodcast: Samen beslissen', thema:[2], added:'2026-10-30', desc:'Aflevering uit seizoen 2 van de Palliapodcast, waarin de auteurs van het boek "In gesprek over het leven en het einde" per thema uit het kwaliteitskader met elkaar in gesprek gaan. Met Hanneke van Laarhoven en Liesbeth Batenburg.', meta:'Palliapodcast · seizoen 2, aflevering 2', url:'https://app.springcast.fm/17076/s22-palliapodcast-samen-beslissen' });
 
 /* ---- materialen van deelnemende organisaties ---- */
