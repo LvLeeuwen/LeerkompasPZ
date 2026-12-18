@@ -2024,10 +2024,31 @@ function renderKnPackage(){
 
   // uit de regio
   const om = alleOrgMaterialen().filter(m=> m.thema.includes(key) && toonItem(m));
+  const naOpenen = knRegioNaOpenen; knRegioNaOpenen = false;
   if(om.length){
     const body = document.createElement('div');
     om.forEach(m=> body.appendChild(orgKaart(m, true)));
-    wrap.appendChild(makeSecCard('s1', nr(), 'Uit de regio: materialen van deelnemende organisaties', subTekst(om), body, false));
+    const kaart = makeSecCard('s1', nr(), 'Uit de regio: materialen van deelnemende organisaties', subTekst(om), body, naOpenen);
+    wrap.appendChild(kaart);
+    if(naOpenen) setTimeout(()=> kaart.scrollIntoView({block:'start', behavior:'smooth'}), 50);
+  } else if(!regioOpen && !NEW.only){
+    /* 18-12-2026: zonder wachtwoord de sectie toch tonen, met een slotje en een wachtwoordveld, zodat bezoekers weten dat er meer is */
+    const body = document.createElement('div');
+    body.innerHTML = `<p style="margin:0 0 8px">Hier staan materialen die de transformatieorganisaties van TPZ Midden-Nederland met elkaar delen, zoals scholingspresentaties, werkinstructies en casuïstiek. Dit deel is afgeschermd met een wachtwoord.</p>
+      <form class="regio-ww-form" onsubmit="event.preventDefault(); openRegio(document.getElementById('kn-regio-ww').value, false, 'kn-regio-ww-fout')">
+        <input type="password" id="kn-regio-ww" placeholder="Wachtwoord" autocomplete="current-password" aria-label="Wachtwoord">
+        <button class="btn" type="submit">Openen</button>
+      </form>
+      <div class="inz-fout" id="kn-regio-ww-fout" role="alert"></div>
+      <p style="margin:8px 0 0;font-size:13px">Nog geen toegang? Neem contact op met <a href="mailto:lonneke.van.leeuwen@tpz-midden.nl?subject=Verzoek%20om%20toegang%20LeerKompas%20(Uit%20de%20regio)" style="color:var(--dk);font-weight:700">Lonneke van Leeuwen</a>.</p>`;
+    wrap.appendChild(makeSecCard('s1', nr(), 'Uit de regio: materialen van deelnemende organisaties', '🔒 met wachtwoord', body, false));
+  } else if(naOpenen){
+    /* net ontgrendeld, maar bij dit onderdeel (nog) geen regiomaterialen */
+    const body = document.createElement('div');
+    body.innerHTML = `<div class="empty-state">Bij dit onderdeel zijn nog geen materialen uit de regio. <a href="#" onclick="goTo({tab:'regio'});return false" style="color:var(--dk);font-weight:700">Bekijk alle materialen uit de regio</a>.</div>`;
+    const kaart = makeSecCard('s1', nr(), 'Uit de regio: materialen van deelnemende organisaties', '', body, true);
+    wrap.appendChild(kaart);
+    setTimeout(()=> kaart.scrollIntoView({block:'start', behavior:'smooth'}), 50);
   }
   if(NEW.only && wrap.children.length <= (THEMA_INTRO[key]?2:1)){
     const e = document.createElement('div'); e.className='empty-state';
@@ -2232,8 +2253,9 @@ async function downloadBijlage(ev, pad, naam){
     a.textContent = tekst;
   }catch(e){ a.textContent = tekst; alert('Deze bijlage kon niet worden opgehaald. Probeer het later opnieuw.'); }
 }
-async function openRegio(ww, stil){
-  const fout = document.getElementById('regio-ww-fout');
+var knRegioNaOpenen = false; /* var, niet let: renderKnPackage kan eerder draaien dan deze regel. true als het wachtwoord bij een kernelement is ingevuld: sectie 'Uit de regio' daarna open tonen */
+async function openRegio(ww, stil, foutId){
+  const fout = document.getElementById(foutId || 'regio-ww-fout');
   if(!ww){ if(!stil) fout.textContent = 'Vul het wachtwoord in.'; return; }
   if(!stil) fout.textContent = 'Bezig met openen…';
   let ok = false;
@@ -2242,6 +2264,7 @@ async function openRegio(ww, stil){
   fout.textContent = '';
   regioOpen = true;
   try{ sessionStorage.setItem('tpzdkb.regio', ww); }catch(e){}
+  if(foutId === 'kn-regio-ww-fout') knRegioNaOpenen = true;
   renderRegio(); renderKn();
 }
 function alleOrgMaterialen(){ return ORG_MATERIALEN.filter(m=> !m.verborgen).concat(concepten.map(c=> Object.assign({ concept:true }, c))); }
